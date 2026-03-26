@@ -1,4 +1,24 @@
 __pycache__/
 *.pyc
 .venv/
-.envb
+.env
+
+# Python cache and tooling
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Local databases
+*.db
+*.sqlite3
+
+# IDE/editor
+.idea/
+.vscode/
